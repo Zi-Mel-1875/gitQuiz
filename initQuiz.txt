@@ -1,0 +1,1 @@
+The thing I keep forgetting is "git remote add origin <pasted>"
