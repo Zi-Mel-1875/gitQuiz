@@ -1,1 +1,2 @@
-The thing I keep forgetting is "git remote add origin <pasted>"
+ThisThe thing I keep forgetting is "git remote add origin <pasted>"
+Yes this is correct because I just checked my notes
